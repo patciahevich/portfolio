@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme {
+  --color-accent: #ff3c3c;
+  --font-oswald: "Oswald", sans-serif;
+  --font-muslish: "Mulish", sans-serif;
+}
