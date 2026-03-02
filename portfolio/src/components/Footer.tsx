@@ -24,11 +24,12 @@ function Footer() {
           <input
             className="w-95 h-15 px-3 py-4.5 border uppercase font-oswald text-[16px]/[24px] text-placeholder"
             name="phone"
+            type="tel"
             placeholder="+1"
           />
           <button
             type="submit"
-            className=" w-50 h-15 px-5 py-4.5 bg-black text-white font-oswald  text-[16px]/[24px] uppercase"
+            className=" w-50 h-15 px-5 py-4.5 bg-black text-white font-oswald  text-[16px]/[24px] uppercase hover:bg-accent transition-colors cursor-pointer"
           >
             book now
           </button>
