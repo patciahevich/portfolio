@@ -2,6 +2,7 @@
 
 @theme {
   --color-accent: #ff3c3c;
+  --color-placeholder: #989898;
   --font-oswald: "Oswald", sans-serif;
   --font-muslish: "Mulish", sans-serif;
 }

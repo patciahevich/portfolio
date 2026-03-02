@@ -1,4 +1,5 @@
 import About from "./components/About";
+import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Packages from "./components/Packages";
 import Portfolio from "./components/Portfolio";
@@ -12,6 +13,7 @@ function App() {
       <Portfolio />
       <Packages />
       <Questions />
+      <Footer />
     </>
   );
 }
