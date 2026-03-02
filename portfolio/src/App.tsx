@@ -2,6 +2,7 @@ import About from "./components/About";
 import Header from "./components/Header";
 import Packages from "./components/Packages";
 import Portfolio from "./components/Portfolio";
+import Questions from "./components/Questions";
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <About />
       <Portfolio />
       <Packages />
+      <Questions />
     </>
   );
 }
