@@ -1,4 +1,5 @@
 import PACKAGES from "../data/packages";
+import type { PackageType } from "../types/package";
 import Package from "./Package";
 
 function Packages() {
@@ -13,7 +14,7 @@ function Packages() {
       </p>
 
       <div className="flex justify-between mt-10">
-        {PACKAGES.map((item) => (
+        {PACKAGES.map((item: PackageType) => (
           <Package data={item} />
         ))}
       </div>
