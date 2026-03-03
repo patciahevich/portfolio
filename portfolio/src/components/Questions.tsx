@@ -12,7 +12,7 @@ function Questions() {
           Everything You Wanted to Ask (and a Bit More)
         </p>
       </aside>
-      <aside className="w-[50%] flex flex-col">
+      <aside className="w-[50%]  flex flex-col">
         {QUESTIONS.map((item, index) => (
           <Question data={item} initial={!index} />
         ))}
