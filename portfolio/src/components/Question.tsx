@@ -17,24 +17,26 @@ function Question({ data, initial }: QuestionOptions) {
 
   return (
     <div className="relative py-4.5 flex flex-col gap-4.5 border-b border-white">
-      <p
-        className="text-[20px]/[28px] uppercase font-oswald hover:text-accent transition-colors cursor-pointer"
-        onClick={toggleOpen}
-      >
-        {question}
-      </p>
+      <div className="group">
+        <p
+          className="text-[20px]/[28px] uppercase font-oswald group-hover:text-accent transition-colors cursor-pointer"
+          onClick={toggleOpen}
+        >
+          {question}
+        </p>
+        <div
+          className="absolute top-7.5 right-0 w-6 h-6  group cursor-pointer"
+          onClick={toggleOpen}
+        >
+          <p className="h-px w-5 bg-white group-hover:bg-accent transition-colors" />
+          {!isOpen ? (
+            <p className="h-px w-5 bg-white rotate-90 group-hover:bg-accent transition-colors" />
+          ) : null}
+        </div>
+      </div>
       {isOpen ? (
         <p className="text-[16px]/[24px] font-muslish">{answer}</p>
       ) : null}
-      <div
-        className="absolute top-7.5 right-0 w-6 h-6  group cursor-pointer"
-        onClick={toggleOpen}
-      >
-        <p className="h-px w-5 bg-white group-hover:bg-accent transition-colors" />
-        {isOpen ? (
-          <p className="h-px w-5 bg-white rotate-90 group-hover:bg-accent transition-colors" />
-        ) : null}
-      </div>
     </div>
   );
 }
