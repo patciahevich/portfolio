@@ -1,8 +1,6 @@
+import handleSubmit from "../tools/handleSubmit";
+
 function Form() {
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    console.log("submit");
-  }
   return (
     <section className="mt-9 mb-5 mx-5 ">
       <h3 className="text-center uppercase font-oswald text-[20px]/[28px]">
