@@ -3,19 +3,19 @@ import type { ContactType } from "../types/contact";
 const CONTACTS: ContactType[] = [
   {
     name: "instagram",
-    href: "www.instagram.com",
+    href: "https://instagram.com",
   },
   {
     name: "telegram",
-    href: "www.telegram.com",
+    href: "https://telegram.com",
   },
   {
     name: "whatsapp",
-    href: "www.whatsapp.com",
+    href: "https://whatsapp.com",
   },
   {
     name: "europe",
-    href: "#",
+    href: "https://google.com",
   },
   {
     name: "+1 234 9843572",
