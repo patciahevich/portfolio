@@ -2,7 +2,7 @@ const links = ["about me", "portfolio", "price", "faq", "contacts"];
 
 function Navigation() {
   return (
-    <nav className=" flex font-oswald">
+    <nav className=" hidden font-oswald medium:flex">
       {links.map((item) => (
         <a
           key={item}

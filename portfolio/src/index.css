@@ -5,22 +5,8 @@
   --color-placeholder: #989898;
   --font-oswald: "Oswald", sans-serif;
   --font-muslish: "Mulish", sans-serif;
-}
-
-@keyframes slide-right {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(100%);
-  }
-}
-
-@keyframes slide-left {
-  0% {
-    transform: translateX(100%);
-  }
-  100% {
-    transform: translateX(0);
-  }
+  --breakpoint-desktop: 1400px;
+  --breakpoint-large: 1200px;
+  --breakpoint-medium: 980px;
+  --breakpoint-small: 750px;
 }

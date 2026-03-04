@@ -13,7 +13,7 @@ function Packages() {
         to your needs.
       </p>
 
-      <div className="flex justify-between mt-10">
+      <div className="flex justify-center flex-wrap gap-5 mt-10 desktop:justify-between">
         {PACKAGES.map((item: PackageType) => (
           <Package data={item} />
         ))}
