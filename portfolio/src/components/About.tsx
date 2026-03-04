@@ -1,6 +1,9 @@
 function About() {
   return (
-    <section className="flex flex-col gap-10  py-15 px-5 font-muslish text-[16px]/[24px]  medium:flex-row  medium:justify-between medium:gap-none">
+    <section
+      id="about"
+      className="flex flex-col gap-10  py-15 px-5 font-muslish text-[16px]/[24px]  medium:flex-row  medium:justify-between medium:gap-none"
+    >
       <div className="w-full mr-10 flex flex-col  gap-10 desktop:w-1/3 desktop:mr-0 medium:w-1/2">
         <div className="w-85 h-85 bg-[url(./about1.png)] bg-cover medium:w-110 medium:h-110 small:w-182 small:h-182" />
         <div>

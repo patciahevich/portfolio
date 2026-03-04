@@ -3,23 +3,23 @@ import type { LinkType } from "../types/link";
 const LINKS: LinkType[] = [
   {
     name: "about me",
-    href: "#",
+    href: "#about",
   },
   {
     name: "portfolio",
-    href: "#",
+    href: "#portfolio",
   },
   {
     name: "price",
-    href: "#",
+    href: "#price",
   },
   {
     name: "faq",
-    href: "#",
+    href: "#faq",
   },
   {
     name: "contacts",
-    href: "#",
+    href: "#contacts",
   },
 ];
 

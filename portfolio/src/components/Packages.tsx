@@ -4,7 +4,7 @@ import Package from "./Package";
 
 function Packages() {
   return (
-    <section className="px-5 py-15">
+    <section id="price" className="px-5 py-15">
       <h2 className="uppercase font-oswald text-[32px]/[40px] mb-2.5">
         Packages & Pricing
       </h2>

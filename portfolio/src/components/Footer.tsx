@@ -3,7 +3,10 @@ import type { ContactType } from "../types/contact";
 
 function Footer() {
   return (
-    <footer className="py-5 flex flex-col justify-center items-center bg-black text-white uppercase font-oswald  text-[16px]/[24px] small:flex-row">
+    <footer
+      id="contacts"
+      className="py-5 flex flex-col justify-center items-center bg-black text-white uppercase font-oswald  text-[16px]/[24px] small:flex-row"
+    >
       {CONTACTS.map((contact: ContactType) => (
         <a
           href={contact.href}

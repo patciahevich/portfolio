@@ -3,7 +3,10 @@ import Question from "./Question";
 
 function Questions() {
   return (
-    <section className=" px-5 py-15 flex flex-col gap-10 bg-black text-white large:flex-row">
+    <section
+      id="faq"
+      className=" px-5 py-15 flex flex-col gap-10 bg-black text-white large:flex-row"
+    >
       <aside className="w-full flex flex-col gap-3 large:w-[50%]">
         <h2 className="uppercase font-oswald text-[32px]/[40px]">
           Frequently Asked Questions

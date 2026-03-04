@@ -2,7 +2,7 @@ import PHOTOS from "../data/portfolio";
 
 function Portfolio() {
   return (
-    <section className="bg-black h-228.5 text-white py-15 px-5">
+    <section id="portfolio" className="bg-black h-228.5 text-white py-15 px-5">
       <h2 className="uppercase font-oswald text-[32px]/[40px]">my portfolio</h2>
       <p className="w-90 mt-3.5">
         Every shoot is a story. Here you’ll find portraits, love stories, family

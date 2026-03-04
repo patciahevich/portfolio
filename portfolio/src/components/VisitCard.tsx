@@ -31,7 +31,10 @@ function VisitCard() {
       <h3 className="pt-5  text-[20px]/[28px] font-oswald font-light uppercase small:text-[20px]/[28px]">
         Capture the Moment. Tell Your Story.
       </h3>
-      <div className="absolute bottom-15 hidden gap-2 text-white group hover:text-accent cursor-pointer small:flex">
+      <a
+        className="absolute bottom-15  hidden gap-2 text-white group hover:text-accent cursor-pointer small:flex"
+        href="#price"
+      >
         <span className="">Scroll down</span>
         <svg
           width="24"
@@ -55,7 +58,7 @@ function VisitCard() {
             stroke-linejoin="round"
           />
         </svg>
-      </div>
+      </a>
     </div>
   );
 }
