@@ -78,6 +78,7 @@ function Portfolio() {
 
             return (
               <div
+                key={id}
                 className="bg-cover shrink-0"
                 style={{
                   width,

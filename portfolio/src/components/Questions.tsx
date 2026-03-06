@@ -17,7 +17,7 @@ function Questions() {
       </aside>
       <aside className="w-full flex flex-col large:w-[50%]">
         {QUESTIONS.map((item, index) => (
-          <Question data={item} initial={!index} />
+          <Question data={item} initial={!index} key={item.question} />
         ))}
       </aside>
     </section>

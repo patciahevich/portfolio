@@ -15,7 +15,7 @@ function Packages() {
 
       <div className="flex justify-center flex-wrap gap-5 mt-10 desktop:justify-between">
         {PACKAGES.map((item: PackageType) => (
-          <Package data={item} />
+          <Package data={item} key={item.name} />
         ))}
       </div>
     </section>

@@ -12,6 +12,7 @@ function Footer() {
           href={contact.href}
           target="blank"
           className="block  px-5 py-4.5 hover:text-accent transition-colors cursor-pointer"
+          key={contact.name}
         >
           {contact.name}
         </a>
