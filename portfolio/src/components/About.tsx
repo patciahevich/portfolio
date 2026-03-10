@@ -1,7 +1,7 @@
 function About() {
   return (
     <section
-      id="about"
+      id="about "
       className="flex flex-col gap-10  py-15 px-5 font-muslish text-[16px]/[24px]  medium:flex-row  medium:justify-between medium:gap-none"
     >
       <div className="w-full mr-10 flex flex-col  gap-10 desktop:w-1/3 desktop:mr-0 medium:w-1/2">
@@ -26,7 +26,7 @@ function About() {
         </p>
         <div className="w-85 h-85 bg-[url(./about2.png)] bg-cover medium:w-110 medium:h-110 small:w-182 small:h-182 " />
       </div>
-      <div className=" flex-col gap-10 flex desktop:w-1/3 medium:hidden">
+      <div className=" flex-col gap-10 flex desktop:w-1/3 medium:hidden large:flex">
         <div className="hidden bg-[url(./about3.png)] w-110 h-110 desktop:block" />
         <p>Seeing with heart. Shooting with soul.</p>
       </div>
