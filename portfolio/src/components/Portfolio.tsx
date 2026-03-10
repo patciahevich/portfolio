@@ -3,9 +3,9 @@ import PHOTOS from "../data/portfolio";
 
 const GAP = 20;
 const INITIAL_SHIFT = 3.5;
+const SPEED = 4.5;
 
 function Portfolio() {
-  const speed = 4.5;
   const fullWidth =
     PHOTOS.reduce((acc, item) => (acc += item.width), 0) + GAP * PHOTOS.length;
   const initialPosition = fullWidth / INITIAL_SHIFT;
@@ -25,11 +25,11 @@ function Portfolio() {
     const maxTranslate = fullWidth - container.offsetWidth;
 
     if (directionRef.current === "r") {
-      positionRef.current = Math.min(positionRef.current + speed, maxTranslate);
+      positionRef.current = Math.min(positionRef.current + SPEED, maxTranslate);
     }
 
     if (directionRef.current === "l") {
-      positionRef.current = Math.max(positionRef.current - speed, 0);
+      positionRef.current = Math.max(positionRef.current - SPEED, 0);
     }
 
     slider.style.transform = `translateX(-${positionRef.current}px)`;
