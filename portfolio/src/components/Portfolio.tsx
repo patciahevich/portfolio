@@ -92,12 +92,12 @@ function Portfolio() {
         </div>
         <div className="absolute top-0 left-0  w-full h-full flex justify-between">
           <div
-            className="w-1/3 h-full bg-accent/10"
+            className="w-1/3 h-full"
             onMouseEnter={moveLeft}
             onMouseLeave={handleMouseLeave}
           />{" "}
           <div
-            className="w-1/3 h-full bg-accent/10"
+            className="w-1/3 h-full"
             onMouseEnter={moveRight}
             onMouseLeave={handleMouseLeave}
           />
