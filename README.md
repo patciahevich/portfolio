@@ -24,7 +24,8 @@ This project is built using:
 
 ## Getting Started ##
 1. Clone this repository;
-2. Install dependencies using `npm install`.
-3. Run the development server `npm run dev`.
-4. Open [localhost](http://localhost:5173/) to see the page in your browser.
-5. Use `npm run build` to build the project.
+2. Go to the folder `cd portfolio`.
+3. Install dependencies using `npm install`.
+4. Run the development server `npm run dev`.
+5. Open [localhost](http://localhost:5173/) to see the page in your browser.
+6. Use `npm run build` to build the project.
