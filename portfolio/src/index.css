@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@theme {
+  --color-accent: #ff3c3c;
+  --color-placeholder: #989898;
+  --font-oswald: "Oswald", sans-serif;
+  --font-muslish: "Mulish", sans-serif;
+  --breakpoint-desktop: 1400px;
+  --breakpoint-large: 1200px;
+  --breakpoint-medium: 980px;
+  --breakpoint-small: 750px;
+}
